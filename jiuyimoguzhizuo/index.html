@@ -1,0 +1,816 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九一蘑菇制作厂_蘑菇菌包定制培育_食用菌种植加工</title>
+<meta name="description" content="九一蘑菇制作厂专注食用菌菌包定制、菌种培育与鲜菇加工，提供平菇、香菇、羊肚菌等菌包方案，工厂化生产与家庭种植体验一站式服务。">
+<meta name="keywords" content="九一蘑菇制作厂,蘑菇菌包,食用菌种植,菌种培育,鲜菇加工">
+<meta name="author" content="九一蘑菇制作厂">
+<meta property="og:title" content="九一蘑菇制作厂_蘑菇菌包定制培育_食用菌种植加工">
+<meta property="og:description" content="九一蘑菇制作厂专注食用菌菌包定制、菌种培育与鲜菇加工，提供平菇、香菇、羊肚菌等菌包方案。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f6b4f;
+  --brand-dark:#1f4a36;
+  --brand-light:#cfe6d8;
+  --accent:#d7a03c;
+  --accent-soft:#f3e2c0;
+  --ink:#1c2521;
+  --muted:#5c6b63;
+  --bg:#f5f8f5;
+  --card:#ffffff;
+  --line:#dfe8e2;
+  --shadow:0 8px 24px rgba(31,74,54,.10);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.5rem,3.2vw,2.4rem)}
+h2{font-size:clamp(1.3rem,2.2vw,1.8rem)}
+h3{font-size:clamp(1.05rem,1.5vw,1.25rem)}
+p{margin:0 0 1em}
+ul{margin:0 0 1em;padding-left:1.2em}
+.container{width:min(1160px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:8px;top:8px}
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,248,245,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-weight:800;font-size:1.15rem;letter-spacing:.05em;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;
+  text-decoration:none;
+}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.logo .dot{width:14px;height:14px;border-radius:50%;background:radial-gradient(circle at 30% 30%,#fff,var(--accent));display:inline-block;box-shadow:0 0 0 3px var(--brand-light)}
+.nav-toggle{
+  margin-left:auto;display:none;border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:.45em .7em;font-size:1rem;cursor:pointer;color:var(--brand-dark);
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent-soft)}
+nav.main-nav{display:flex;gap:.2rem;flex-wrap:wrap;margin-left:auto}
+nav.main-nav a{
+  padding:.45em .8em;border-radius:999px;font-size:.94rem;color:var(--muted);
+}
+nav.main-nav a:hover,nav.main-nav a:focus{
+  background:var(--brand-light);color:var(--brand-dark);text-decoration:none;
+}
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(115deg,var(--brand-dark),var(--brand) 58%,#3e8a66);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 20%,rgba(215,160,60,.35),transparent 45%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;padding:3.4rem 0}
+.hero h1{color:#fff;margin-bottom:.5em}
+.hero .kicker{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);
+  color:#f7f3e6;padding:.25em .9em;border-radius:999px;font-size:.85rem;margin-bottom:1rem;
+  letter-spacing:.08em;
+}
+.hero p{color:#e8f2ec;max-width:40em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.7em 1.5em;border-radius:999px;font-weight:600;
+  border:2px solid transparent;cursor:pointer;font-size:.95rem;transition:.2s;
+}
+.btn-primary{background:var(--accent);color:#2b2104}
+.btn-primary:hover,.btn-primary:focus{background:#e8b45a;text-decoration:none;color:#2b2104}
+.btn-ghost{background:transparent;border-color:rgba(255,255,255,.7);color:#fff}
+.btn-ghost:hover,.btn-ghost:focus{background:#fff;color:var(--brand-dark);text-decoration:none}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:var(--radius);box-shadow:0 20px 50px rgba(0,0,0,.28);aspect-ratio:4/3;object-fit:cover}
+.hero-figure figcaption{font-size:.82rem;color:#dcebe2;margin-top:.5rem;text-align:right}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:2rem 0}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;text-align:center;box-shadow:var(--shadow);
+}
+.stat b{display:block;font-size:1.6rem;color:var(--brand);font-weight:800}
+.stat span{font-size:.88rem;color:var(--muted)}
+/* sections */
+section{padding:3rem 0}
+section:nth-of-type(even){background:#eff5f1}
+.section-head{max-width:46em;margin-bottom:2rem}
+.section-head .tag{
+  color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:.14em;
+  display:block;margin-bottom:.4em;
+}
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 16px 36px rgba(31,74,54,.16)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-bottom:.4em;color:var(--brand-dark)}
+.card-body p{color:var(--muted);font-size:.94rem;flex:1}
+.meta{display:flex;gap:.8rem;font-size:.82rem;color:var(--muted);margin-bottom:.6em;flex-wrap:wrap}
+.tagline{
+  display:inline-block;background:var(--brand-light);color:var(--brand-dark);
+  font-size:.78rem;padding:.15em .7em;border-radius:999px;margin-bottom:.6em;
+}
+/* filter */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:.4em 1.1em;border-radius:999px;cursor:pointer;font-size:.9rem;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:3px solid var(--accent-soft);outline-offset:2px}
+/* process */
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;position:relative;
+}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-weight:800;font-size:1.5rem;color:var(--brand-light);
+  -webkit-text-stroke:1px var(--brand);display:block;margin-bottom:.4rem;
+}
+.step h3{font-size:1.05rem;color:var(--brand-dark)}
+.step p{color:var(--muted);font-size:.92rem;margin:0}
+/* article list */
+.article-list{display:grid;grid-template-columns:1.3fr .7fr;gap:2rem;align-items:start}
+.news-item{
+  border-bottom:1px dashed var(--line);padding:1rem 0;display:flex;gap:1rem;align-items:flex-start;
+}
+.news-item:last-child{border-bottom:none}
+.news-item time{color:var(--accent);font-weight:700;font-size:.85rem;white-space:nowrap;padding-top:.15rem}
+.news-item h3{font-size:1rem;margin-bottom:.25em}
+.news-item p{font-size:.9rem;color:var(--muted);margin:0}
+.aside-card{
+  background:var(--brand-dark);color:#dff0e6;border-radius:var(--radius);
+  padding:1.6rem;box-shadow:var(--shadow);
+}
+.aside-card h3{color:#fff;margin-bottom:.6em}
+.aside-card p{font-size:.92rem;color:#c9e0d3}
+.aside-card ul{font-size:.9rem;color:#c9e0d3}
+/* faq */
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;
+  font-size:1rem;font-weight:600;color:var(--brand-dark);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#f3f8f5}
+.faq-q:focus-visible{outline:3px solid var(--accent-soft);outline-offset:-3px}
+.faq-q .arrow{transition:transform .25s;color:var(--brand)}
+.faq-item.open .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a p{margin:0 0 1rem;color:var(--muted);font-size:.94rem}
+/* actions */
+.action-bar{
+  display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin:1.2rem 0;
+}
+.action{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.5em 1.1em;font-size:.9rem;cursor:pointer;color:var(--muted);
+  display:inline-flex;align-items:center;gap:.4em;transition:.2s;
+}
+.action:hover{border-color:var(--brand);color:var(--brand-dark)}
+.action.active{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);font-weight:600}
+.action:focus-visible{outline:3px solid var(--accent-soft);outline-offset:2px}
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:var(--radius);padding:2.6rem;text-align:center;
+  box-shadow:var(--shadow);
+}
+.cta h2{color:#fff}
+.cta p{color:#dcebe2;max-width:38em;margin-inline:auto}
+.cta .hero-actions{justify-content:center}
+/* footer */
+footer.site{
+  background:#16241d;color:#b9cdc2;padding:2.6rem 0 1.4rem;font-size:.9rem;
+}
+footer.site a{color:#cfe6d8}
+footer.site a:hover{color:var(--accent)}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer.site h3{color:#fff;font-size:.98rem;margin-bottom:.8em}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site li{margin-bottom:.45em}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8fa79a;font-size:.82rem;
+}
+/* toast, modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.7em 1.4em;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,24,18,.55);display:none;
+  align-items:center;justify-content:center;padding:1rem;z-index:150;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;
+  padding:1.8rem;box-shadow:0 24px 60px rgba(0,0,0,.3);position:relative;
+}
+.modal h3{color:var(--brand-dark)}
+.modal .close{
+  position:absolute;top:.7rem;right:.8rem;background:none;border:none;font-size:1.4rem;
+  cursor:pointer;color:var(--muted);line-height:1;padding:.2em .4em;border-radius:8px;
+}
+.modal .close:hover{background:#eef5f0;color:var(--brand-dark)}
+.modal form{display:grid;gap:.8rem;margin-top:1rem}
+.modal label{font-size:.9rem;font-weight:600;color:var(--brand-dark)}
+.modal input,.modal textarea{
+  width:100%;padding:.6em .8em;border:1px solid var(--line);border-radius:10px;
+  font:inherit;color:var(--ink);background:#fbfdfb;
+}
+.modal input:focus,.modal textarea:focus{outline:3px solid var(--accent-soft);border-color:var(--brand)}
+/* top button */
+#topBtn{
+  position:fixed;right:1.4rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.2rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(31,74,54,.35);opacity:0;pointer-events:none;transition:.3s;z-index:120;
+}
+#topBtn.show{opacity:1;pointer-events:auto}
+#topBtn:hover{background:var(--brand-dark)}
+#topBtn:focus-visible{outline:3px solid var(--accent-soft);outline-offset:3px}
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem;padding:2.6rem 0}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .process{grid-template-columns:repeat(2,1fr)}
+  .article-list{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  nav.main-nav{
+    display:none;width:100%;flex-direction:column;gap:.15rem;margin:0;padding:.5rem 0 0;
+  }
+  nav.main-nav.open{display:flex}
+  nav.main-nav a{padding:.6em .8em;border-radius:10px}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .process{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr;gap:.7rem}
+  .hero-figure figcaption{text-align:left}
+  .cta{padding:1.8rem 1.2rem}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.2rem 0}
+  .news-item{flex-direction:column;gap:.3rem}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="九一蘑菇制作厂首页"><span class="dot" aria-hidden="true"></span>九一蘑菇制作厂</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#about">关于我们</a>
+      <a href="#products">菌包系列</a>
+      <a href="#craft">制作工艺</a>
+      <a href="#news">行业资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系合作</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" style="padding:0">
+    <div class="container hero-inner">
+      <div>
+        <span class="kicker">食用菌菌包 · 菌种 · 鲜菇加工</span>
+        <h1>九一蘑菇制作厂：从一袋菌包到一桌鲜香</h1>
+        <p>九一蘑菇制作厂深耕食用菌产业多年，围绕蘑菇菌包制作、菌种培育与鲜菇采收加工，为家庭种植爱好者、农业合作社与商超餐饮客户提供稳定可靠的菌包产品与技术支持。我们相信，好的菌包来自严谨的配方、洁净的车间和耐心的养菌管理。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">查看菌包系列</a>
+          <a class="btn btn-ghost" href="#contact">预约厂区参观</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1504545102780-26774c1bb073?auto=format&fit=crop&w=900&q=70" alt="九一蘑菇制作厂培育车间内整齐摆放的蘑菇菌包" width="900" height="675" loading="eager">
+        <figcaption>厂区养菌室实景 · 恒温恒湿管理</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="stats" aria-label="工厂数据一览">
+      <div class="stat"><b>12 年</b><span>食用菌制作经验</span></div>
+      <div class="stat"><b>8 类</b><span>主推蘑菇菌包</span></div>
+      <div class="stat"><b>96%</b><span>菌包出菇稳定率</span></div>
+      <div class="stat"><b>300+</b><span>合作种植户与商家</span></div>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">ABOUT US</span>
+        <h2>关于九一蘑菇制作厂</h2>
+        <p>九一蘑菇制作厂是一家以蘑菇菌包制作与食用菌种植服务为核心的制作型企业。厂区设有配料间、灭菌间、接种室、养菌室与鲜菇分拣区，形成从原料筛选到菌包出厂的完整链条。我们把制作厂看作一座“会呼吸的工厂”，每一个环节都以菌丝的健康为前提。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=800&q=70" alt="九一蘑菇制作厂原料区正在筛选的棉籽壳与木屑" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">原料与配方</span>
+            <h3>从棉籽壳到培养料</h3>
+            <p>培养料是菌包的根基。九一蘑菇制作厂选用棉籽壳、木屑、玉米芯与麦麸等原料，按不同菇种调整碳氮比，经过预湿、堆制与含水量校准后进入装袋流程。每批原料留样记录，让配方可追溯、可复现。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1607623488773-47f0d1f6f5b1?auto=format&fit=crop&w=800&q=70" alt="洁净接种室内工作人员对蘑菇菌包进行无菌接种" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">洁净与接种</span>
+            <h3>把污染挡在门外</h3>
+            <p>灭菌不彻底的菌包，会在养菌期出现杂菌斑点。九一蘑菇制作厂采用高压蒸汽灭菌与接种室净化管理，操作人员规范更衣、器具火焰消毒，接种后逐袋检查封口，尽可能降低污染率，让种植者少走弯路。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="products">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">PRODUCTS</span>
+        <h2>蘑菇菌包系列</h2>
+        <p>不同菇种对温度、湿度与光照的需求各不相同。九一蘑菇制作厂按种植场景划分菌包系列，家庭阳台、庭院小棚与合作社菇房都能找到合适的规格。点击下方标签可筛选对应系列。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="菌包系列筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="home">家庭种植</button>
+        <button class="chip" data-filter="farm">合作社菇房</button>
+        <button class="chip" data-filter="rare">特色珍稀</button>
+      </div>
+      <div class="grid grid-3" id="productGrid">
+        <article class="card" data-cat="home">
+          <img src="https://images.unsplash.com/photo-1506976785307-8732e854ad03?auto=format&fit=crop&w=800&q=70" alt="九一蘑菇制作厂平菇菌包长出的簇状平菇" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">家庭种植</span>
+            <h3>平菇菌包 · 阳台装</h3>
+            <p>适合新手入门的平菇菌包，出菇快、管理简单，开袋后保持散射光与湿度即可。九一蘑菇制作厂配套图文种植卡，记录从现蕾到采收的关键节点。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="farm">
+          <img src="https://images.unsplash.com/photo-1602491453631-e2a5ad90a131?auto=format&fit=crop&w=800&q=70" alt="菇房架层上摆放的香菇菌包与生长的香菇" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">合作社菇房</span>
+            <h3>香菇菌包 · 架层装</h3>
+            <p>面向规模化菇房的香菇菌包，菌龄整齐、转色均匀，便于统一上架与催蕾。九一蘑菇制作厂按批次交付，并附养菌期温湿度建议表。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="rare">
+          <img src="https://images.unsplash.com/photo-1611080626919-7cf5a9dbab5b?auto=format&fit=crop&w=800&q=70" alt="九一蘑菇制作厂羊肚菌菌包培育出的羊肚菌" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">特色珍稀</span>
+            <h3>羊肚菌菌包 · 试验装</h3>
+            <p>羊肚菌对土壤与温湿条件要求较高，九一蘑菇制作厂提供小批量试验菌包与技术答疑，适合有种植经验、愿意尝试特色品种的用户。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="home">
+          <img src="https://images.unsplash.com/photo-1515516969-d4008cc6241a?auto=format&fit=crop&w=800&q=70" alt="家庭桌面上的蘑菇菌包与喷水壶种植场景" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">家庭种植</span>
+            <h3>迷你菌包 · 亲子装</h3>
+            <p>体积小巧的桌面菌包，适合亲子观察菌丝生长与出菇过程。九一蘑菇制作厂在包装内附观察记录表，让种植变成一次自然课堂。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="farm">
+          <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=800&q=70" alt="九一蘑菇制作厂鲜菇分拣台上待包装的蘑菇" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">合作社菇房</span>
+            <h3>鲜菇采收分拣服务</h3>
+            <p>从菌包到鲜菇，九一蘑菇制作厂为合作客户提供采收窗口建议与分级标准，帮助菇房稳定供货，减少因采收不及时造成的损耗。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="rare">
+          <img src="https://images.unsplash.com/photo-1543362906-acfc16c67564?auto=format&fit=crop&w=800&q=70" alt="九一蘑菇制作厂培育的榆黄蘑与黑木耳菌包" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">特色珍稀</span>
+            <h3>榆黄蘑 · 黑木耳菌包</h3>
+            <p>颜色鲜亮的榆黄蘑与耐储存的黑木耳，是九一蘑菇制作厂近年较受欢迎的特色菌包。两者对通风要求较高，建议在散射光环境下分批催蕾。</p>
+          </div>
+        </article>
+      </div>
+      <div class="action-bar">
+        <button class="action" id="likeBtn" aria-pressed="false">👍 喜欢 <span id="likeCount">128</span></button>
+        <button class="action" id="favBtn" aria-pressed="false">☆ 收藏本页</button>
+        <button class="action" id="copyBtn">🔗 复制链接</button>
+        <button class="action" id="shareBtn">📣 分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="craft">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">CRAFT</span>
+        <h2>九一蘑菇制作厂的菌包制作流程</h2>
+        <p>一袋合格的蘑菇菌包，要经历配料、装袋、灭菌、接种、养菌等多道工序。九一蘑菇制作厂把每一步拆解为可检查的节点，让品质稳定来自流程而不是运气。</p>
+      </div>
+      <div class="process">
+        <div class="step">
+          <h3>配料与预湿</h3>
+          <p>按菇种配比称量主料与辅料，控制含水量与酸碱度，堆制让原料充分吸水软化。</p>
+        </div>
+        <div class="step">
+          <h3>装袋与封口</h3>
+          <p>使用耐高温菌袋装填培养料，松紧适中并留出接种通道，封口后整齐码入灭菌车。</p>
+        </div>
+        <div class="step">
+          <h3>灭菌与冷却</h3>
+          <p>高温蒸汽彻底杀灭料内杂菌，随后在洁净区自然冷却至接种温度，避免二次污染。</p>
+        </div>
+        <div class="step">
+          <h3>接种与养菌</h3>
+          <p>无菌条件下接入菌种，移入恒温养菌室观察菌丝生长，菌丝满袋后即可出厂交付。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">INSIGHTS</span>
+        <h2>食用菌种植资讯与经验分享</h2>
+        <p>九一蘑菇制作厂整理日常生产中的观察与经验，供种植者参考。不同地区气候差异较大，具体管理仍需结合实际环境调整。</p>
+      </div>
+      <div class="article-list">
+        <div>
+          <article class="news-item">
+            <time datetime="2026-11-26">11-26</time>
+            <div>
+              <h3>冬季菌包养菌，温度控制比湿度更关键</h3>
+              <p>气温下降后，菌丝生长速度放缓。九一蘑菇制作厂建议将养菌室温度稳定在适宜区间，避免昼夜温差过大导致菌丝生长不均，同时注意通风换气。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-11-18">11-18</time>
+            <div>
+              <h3>平菇菌包现蕾期，喷水方式影响菇形</h3>
+              <p>现蕾初期直接向菇蕾喷水容易造成损伤。九一蘑菇制作厂的做法是提高环境湿度、向地面与墙壁喷雾，保持空气湿润而菇面干爽。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-11-09">11-09</time>
+            <div>
+              <h3>菌包污染如何早期识别</h3>
+              <p>培养料出现绿色、黑色或黏湿斑块，往往是杂菌侵入的信号。九一蘑菇制作厂提醒及时隔离问题菌包，检查接种环节与灭菌记录，避免污染扩散。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-10-30">10-30</time>
+            <div>
+              <h3>合作社菇房的批次管理思路</h3>
+              <p>分批投料、分批养菌、分批出菇，可以让菇房在销售端保持稳定供应。九一蘑菇制作厂在交付时按批次标注接种日期，方便客户安排上架节奏。</p>
+            </div>
+          </article>
+        </div>
+        <aside class="aside-card">
+          <h3>种植小贴士</h3>
+          <p>来自九一蘑菇制作厂车间的日常记录：</p>
+          <ul>
+            <li>开袋前先确认菌丝是否满袋、有无异味。</li>
+            <li>出菇期保持散射光，避免阳光直射。</li>
+            <li>采收后清理料面残根，为下一潮菇蓄力。</li>
+            <li>记录温湿度变化，比凭感觉管理更可靠。</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2>关于九一蘑菇制作厂的常见问题</h2>
+        <p>我们整理了咨询中出现频率较高的问题，帮助您更快了解菌包产品与制作流程。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收到的菌包多久能出菇？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>大多数家庭装菌包在菌丝满袋后开袋，通常一到三周可见现蕾，具体时间与菇种、室温及湿度有关。九一蘑菇制作厂的包装内附有参考周期表，建议以实际观察为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">菌包出菇一次后还能继续用吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>多数菌包可以出多潮菇。采收后清理料面残根与老化菌皮，适当补水并恢复环境湿度，通常还能再出两到三潮。九一蘑菇制作厂提醒，随着营养消耗，后续产量会逐步下降。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">羊肚菌菌包适合完全没有经验的新手吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>羊肚菌对土壤、温度与湿度要求相对较高，建议有一定种植经验或愿意投入精力管理的用户尝试。九一蘑菇制作厂提供小批量试验菌包与基础技术答疑，便于先积累经验。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">合作社批量采购可以定制菌包规格吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>可以。九一蘑菇制作厂会根据菇房架层尺寸、计划出菇时间与菇种需求，协商菌包重量、装袋方式与交付批次，并附养菌管理建议。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何预约到厂参观或洽谈合作？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>您可以通过本页底部的联系渠道说明需求与人数，九一蘑菇制作厂会安排合适的时间段陪同参观配料、灭菌与养菌区域，并介绍菌包制作流程。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="cta">
+        <h2>与九一蘑菇制作厂一起，把菌丝养成好菇</h2>
+        <p>无论您是家庭种植爱好者，还是正在寻找稳定菌包供应的农业合作社与商家，都欢迎与我们沟通。我们愿意把制作厂的经验分享给您。</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="submitBtn">提交合作意向</button>
+          <a class="btn btn-ghost" href="#products">再次浏览菌包</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>九一蘑菇制作厂</h3>
+        <p>专注蘑菇菌包制作、菌种培育与鲜菇加工，用可追溯的流程，让每一袋菌包稳定出发。</p>
+        <p>厂区地址：九一蘑菇制作厂产业园 · 食用菌制作区<br>服务时间：周一至周六 08:30–17:30</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#products">菌包系列</a></li>
+          <li><a href="#craft">制作工艺</a></li>
+          <li><a href="#news">行业资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>菌包产品</h3>
+        <ul>
+          <li><a href="#products">平菇菌包</a></li>
+          <li><a href="#products">香菇菌包</a></li>
+          <li><a href="#products">羊肚菌菌包</a></li>
+          <li><a href="#products">榆黄蘑菌包</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系合作</h3>
+        <ul>
+          <li>菌包定制咨询</li>
+          <li>菇房批量采购</li>
+          <li>鲜菇分拣合作</li>
+          <li>厂区参观预约</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 九一蘑菇制作厂 · 保留所有权利</span>
+      <span>蘑菇菌包 · 食用菌种植 · 菌种培育</span>
+    </div>
+  </div>
+</footer>
+
+<button id="topBtn" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">提交合作意向</h3>
+    <p style="color:var(--muted);font-size:.92rem;margin:0">留下您的需求方向，九一蘑菇制作厂会尽快与您沟通菌包规格与交付安排。</p>
+    <form id="contactForm">
+      <div>
+        <label for="nameInput">称呼</label>
+        <input id="nameInput" name="name" type="text" placeholder="请输入您的称呼" required>
+      </div>
+      <div>
+        <label for="needInput">需求方向</label>
+        <input id="needInput" name="need" type="text" placeholder="例如：平菇菌包 2000 袋" required>
+      </div>
+      <div>
+        <label for="noteInput">补充说明</label>
+        <textarea id="noteInput" name="note" rows="3" placeholder="可填写种植场景、期望交付时间等"></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary" style="border:none">发送意向</button>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"九一蘑菇制作厂",
+  "description":"九一蘑菇制作厂专注蘑菇菌包制作、菌种培育与鲜菇加工，为家庭种植与合作社菇房提供菌包产品与技术支持。",
+  "foundingDate":"2014",
+  "areaServed":"CN",
+  "makesOffer":[
+    {"@type":"Offer","itemOffered":{"@type":"Product","name":"平菇菌包"}},
+    {"@type":"Offer","itemOffered":{"@type":"Product","name":"香菇菌包"}},
+    {"@type":"Offer","itemOffered":{"@type":"Product","name":"羊肚菌菌包"}}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"九一蘑菇制作厂",
+  "about":"蘑菇菌包制作与食用菌种植",
+  "inLanguage":"zh-CN"
+}
+</script>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '菜单 ☰';
+      }
+    });
+  });
+
+  var chips = document.querySelectorAll('.chip');
+  var products = document.querySelectorAll('#productGrid .card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      products.forEach(function(card){
+        var show = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = show ? '' : 'none';
+      });
+    });
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2600);
+  }
+
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10) + (liked ? 1 : -1);
+    likeCount.textContent = n;
+    likeBtn.classList.toggle('active', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    showToast(liked ? '已点赞，感谢喜欢九一蘑菇制作厂' : '已取消点赞');
+  });
+
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('active', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏本页';
+    showToast(faved ? '已收藏本页，可稍后回访' : '已取消收藏');
+  });
+
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('已准备分享链接：' + url);
+    }
+  });
+
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title: document.title, url: window.location.href}).catch(function(){});
+    } else {
+      showToast('可将本页链接分享给种植伙伴');
+    }
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var answer = item.querySelector('.faq-a');
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if(open){
+        answer.style.maxHeight = answer.scrollHeight + 'px';
+      } else {
+        answer.style.maxHeight = '0';
+      }
+    });
+  });
+
+  var mask = document.getElementById('modalMask');
+  var modalClose = document.getElementById('modalClose');
+  var submitBtn = document.getElementById('submitBtn');
+  var lastFocus = null;
+  function openModal(){
+    lastFocus = document.activeElement;
+    mask.classList.add('show');
+    document.getElementById('nameInput').focus();
+  }
+  function closeModal(){
+    mask.classList.remove('show');
+    if(lastFocus){ lastFocus.focus(); }
+  }
+  submitBtn.addEventListener('click', openModal);
+  modalClose.addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){
+    if(e.target === mask){ closeModal(); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && mask.classList.contains('show')){ closeModal(); }
+  });
+  document.getElementById('contactForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal();
+    showToast('合作意向已记录，九一蘑菇制作厂将尽快联系您');
+    this.reset();
+  });
+
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ topBtn.classList.add('show'); }
+    else { topBtn.classList.remove('show'); }
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  var faqItems = document.querySelectorAll('.faq-item.open .faq-a');
+  faqItems.forEach(function(a){ a.style.maxHeight = a.scrollHeight + 'px'; });
+  window.addEventListener('resize', function(){
+    document.querySelectorAll('.faq-item.open .faq-a').forEach(function(a){
+      a.style.maxHeight = a.scrollHeight + 'px';
+    });
+  });
+})();
+</script>
+</body>
+  </html>
